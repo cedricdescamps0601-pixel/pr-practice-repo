@@ -12,3 +12,10 @@ It doesn't do much yet — it's a sandbox for learning how to:
 4. Merge it
 
 Feel free to add improvements!
+
+## Getting started
+
+```bash
+git clone https://github.com/cedricdescamps0601-pixel/pr-practice-repo.git
+cd pr-practice-repo
+```
